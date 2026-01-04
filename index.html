@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEALCON 2026 - Conference Website</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-slate-800 antialiased">
+
+    <header class="glass-header fixed top-0 left-0 right-0 z-50 shadow-sm">
+        <nav class="container mx-auto max-w-7xl px-6 py-4 flex justify-between items-center">
+            <a href="#" id="logo-link" class="nav-link" data-page="home">
+                <div class="text-2xl font-bold text-blue-700 flex items-center space-x-2">
+                    <svg class="w-8 h-8 text-blue-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 14l9-5-9-5-9 5 9 5z"></path>
+                        <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.079 12.079 0 01.665-6.479L12 14z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.079 12.079 0 01.665-6.479L12 14zm-4 0l-4-2.222m8 0l4-2.222"></path>
+                    </svg>
+                    <span class="text-2xl font-bold text-blue-700">HEALCON 2026</span>
+                </div>
+            </a>
+            
+            <div id="navbar" class="hidden md:flex space-x-6 items-center">
+                <a href="#" id="home-link" class="nav-link text-slate-600 hover:text-teal-600 transition duration-300 nav-active" data-page="home">Home</a>
+                <a href="#" class="nav-link text-slate-600 hover:text-teal-600 transition duration-300" data-page="about">About Us</a>
+                <a href="#" class="nav-link text-slate-600 hover:text-teal-600 transition duration-300" data-page="committees">Committees</a>
+                <a href="#" class="nav-link text-slate-600 hover:text-teal-600 transition duration-300" data-page="tracks">Conference Track</a>
+                <a href="#" class="nav-link text-slate-600 hover:text-teal-600 transition duration-300" data-page="papers">Call for Papers</a>
+                
+                <a href="#" id="desktop-register-button" class="bg-teal-600 text-white px-5 py-2 rounded-xl shadow-md hover:bg-teal-700 transition-all duration-300 font-medium transform hover:scale-105" data-page="register">
+                    Register
+                </a>
+            </div>
+            
+            <button id="mobileMenuButton" class="md:hidden text-slate-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        
+        <div id="mobileMenu" class="hidden md:hidden glass-header border-t border-slate-100">
+            <a href="#" id="mobile-home-link" class="nav-link-mobile block px-6 py-3 text-slate-600 hover:bg-slate-50/50" data-page="home">Home</a>
+            <a href="#" class="nav-link-mobile block px-6 py-3 text-slate-600 hover:bg-slate-50/50" data-page="about">About Us</a>
+            <a href="#" class="nav-link-mobile block px-6 py-3 text-slate-600 hover:bg-slate-50/50" data-page="committees">Committees</a>
+            <a href="#" class="nav-link-mobile block px-6 py-3 text-slate-600 hover:bg-slate-50/50" data-page="tracks">Conference Track</a>
+            <a href="#" class="nav-link-mobile block px-6 py-3 text-slate-600 hover:bg-slate-50/50" data-page="papers">Call for Papers</a>
+            <a href="#" id="mobile-register-button" class="block px-6 py-3 text-white bg-teal-600 hover:bg-teal-700 font-medium" data-page="register">Register</a>
+        </div>
+    </header>
+
+    <main class="pt-16">
+        <div id="home-page" class="page-content">
+            <section id="home" class="relative bg-cover bg-center h-screen min-h-[700px] flex items-center" style="background-image: url('bwuimage.jpeg')">
+                <div class="absolute inset-0 bg-black opacity-40"></div>
+                
+                <div class="container mx-auto max-w-7xl px-6 relative z-10">
+                    <div class="w-full md:w-2/3 lg:w-1/2">
+                        <div class="backdrop-blur-lg p-8 md:p-12 rounded-xl shadow-2xl border border-white/20">
+                            <p class="text-lg md:text-xl font-medium text-teal-300 mb-2">26-27th February 2026</p>
+                            <h1 class="text-3xl md:text-5xl font-extrabold mb-4 leading-tight text-white">
+                                Healthcare & Hospital Management Conference (HEALCON 2026)
+                            </h1>
+                            <p class="text-lg md:text-xl text-slate-100 mb-6 max-w-3xl mx-auto">
+                                THEME: Sustainable Healthcare, Public Health, and Management: Building Resilience through AI and Innovation
+                            </p>
+                            <p class="text-md text-slate-200 mb-8">
+                                Venue: Brainware University, Barasat, Kolkata, West Bengal, India.
+                            </p>
+                            <div class="flex flex-col sm:flex-row justify-start space-y-4 sm:space-y-0 sm:space-x-4">
+                                <a href="#" class="nav-link bg-teal-600 text-white px-8 py-3 rounded-xl shadow-lg font-semibold text-lg hover:bg-teal-700 transition duration-300 transform hover:scale-105" data-page="about">
+                                    Know More
+                                </a>
+                                <a href="#" class="nav-link border-2 border-white text-white px-8 py-3 rounded-xl shadow-lg font-semibold text-lg hover:bg-white hover:text-blue-700 transition duration-300 transform hover:scale-105" data-page="committees">
+                                    View Committees
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="venue" class="py-20">
+                <div class="container mx-auto max-w-7xl px-6">
+                    <div class="text-center mb-12">
+                         <h2 class="text-4xl font-extrabold text-slate-900">Venue</h2>
+                         <div class="w-24 h-1.5 bg-teal-600 mx-auto mt-4 rounded-xl"></div>
+                    </div>
+                    <div class="glass-card max-w-5xl mx-auto p-10 md:p-12 text-center">
+                        <p class="text-center text-xl text-slate-700 leading-relaxed">
+                            The conference will be held at <strong class="font-semibold text-slate-900">Brainware University, Barasat, Kolkata, West Bengal, India</strong>. Conveniently located, the venue is approximately 12 km (25–30 minutes) from Netaji Subhas Chandra Bose International Airport, Kolkata, ensuring easy accessibility for national and international participants.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="about-page" class="page-content hidden">
+            <section id="about" class="py-20">
+                <div class="container mx-auto max-w-7xl px-6 grid md:grid-cols-2 gap-12 items-center">
+                    <div class="glass-card p-4">
+                        <img src="https://placehold.co/600x400/e2e8f0/64748b?text=University+Campus" 
+                             alt="University Campus" 
+                             class="rounded-xl shadow-2xl object-cover w-full h-full"
+                             onerror="this.src='https://placehold.co/600x400'">
+                    </div>
+                    
+                    <div class="space-y-8">
+                        <div id="about-conference" class="glass-card p-8">
+                            <h2 class="text-3xl font-bold text-slate-900 mb-4">About the Conference</h2>
+                            <div class="w-20 h-1 bg-teal-600 mb-4 rounded-xl"></div>
+                            <p class="text-lg text-slate-700 leading-relaxed mb-4">
+                                The Healthcare & Hospital Management Conference (HEALCON 2026) is envisioned as a global academic and professional platform dedicated to shaping the future of healthcare through Artificial Intelligence (AI), innovation, and sustainability. In the wake of the COVID-19 pandemic, healthcare systems across the world have entered a phase of rapid digital transformation. HEALCON 2026 aims to bring together academicians, researchers, healthcare professionals, policymakers, and industry leaders to explore how technological advancements can be strategically harnessed to create a resilient, inclusive, and sustainable healthcare ecosystem.
+                            </p>
+                            <p class="text-lg text-slate-700 leading-relaxed">
+                                Through a series of expert discussions, keynote addresses, and collaborative sessions, HEALCON 2026 will address critical questions about how technology and human-centered management can coexist to promote long-term sustainability in healthcare delivery.
+                            </p>
+                        </div>
+                         <div id="about-university" class="glass-card p-8">
+                            <h2 class="text-3xl font-bold text-slate-900 mb-4">About Brainware University</h2>
+                            <div class="w-20 h-1 bg-teal-600 mb-4 rounded-xl"></div>
+                            <p class="text-lg text-slate-700 leading-relaxed">
+                                Brainware University, located in Kolkata, West Bengal, is a leading private institution committed to academic excellence, innovation, and industry-oriented education. Offering diverse programs in engineering, management, health sciences, law, and humanities, the university emphasizes research, skill development, and holistic growth to prepare students for global careers and societal contribution. With state-of-the-art infrastructure, modern laboratories, digital libraries, and well-equipped campuses, it offers diverse programs across disciplines, fostering skill development, holistic growth, and career readiness for students in a global context.
+                            </p>
+                        </div>
+                         <div id="about-dept" class="glass-card p-8">
+                            <h2 class="text-3xl font-bold text-slate-900 mb-4">About the Department of Hospital Management</h2>
+                            <div class="w-20 h-1 bg-teal-600 mb-4 rounded-xl"></div>
+                            <p class="text-lg text-slate-700 leading-relaxed">
+                                The Department of Hospital Management at Brainware University is dedicated to preparing future healthcare leaders through industry-focused education and training. With expert faculty, modern infrastructure, and strong hospital collaborations, the department emphasizes healthcare administration, operations, and policy, fostering skilled professionals ready to excel in dynamic healthcare environments.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="committees-page" class="page-content hidden">
+            <section id="keynote-speakers" class="py-20">
+                <div class="container mx-auto max-w-7xl px-6">
+                    <div class="text-center mb-12">
+                        <h2 class="text-4xl font-extrabold text-slate-900">Keynote Speakers</h2>
+                        <div class="w-24 h-1.5 bg-teal-600 mx-auto mt-4 rounded-xl"></div>
+                        <p class="text-lg text-slate-600 mt-4 max-w-2xl mx-auto">
+                            Esteemed experts sharing their insights and vision.
+                        </p>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">DR. DHRUBA KUMAR GAUTAM</h3>
+                                <p class="text-blue-600 font-medium">VICE CHANCELLOR</p>
+                                <p class="text-slate-600 text-sm mt-1">MID WEST UNIVERSITY, NEPAL</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="DR. DHRUBA KUMAR GAUTAM" data-speaker-org="MID WEST UNIVERSITY, NEPAL">
+                                ✨ Learn More
+                            </button>
+                        </div>
+                        
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">DR. MONODIP ROY CHAUDHURI</h3>
+                                <p class="text-blue-600 font-medium">PROFESSOR</p>
+                                <p class="text-slate-600 text-sm mt-1">ST. XAVIER’S UNIVERSITY, KOLKATA</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="DR. MONODIP ROY CHAUDHURI" data-speaker-org="ST. XAVIER’S UNIVERSITY, KOLKATA">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">DR. RITUPARNA BASU</h3>
+                                <p class="text-blue-600 font-medium">PROFESSOR</p>
+                                <p class="text-slate-600 text-sm mt-1">IMI KOLKATA</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="DR. RITUPARNA BASU" data-speaker-org="IMI KOLKATA">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">DR. DHRUBASISH SARKAR</h3>
+                                <p class="text-blue-600 font-medium">PROFESSOR</p>
+                                <p class="text-slate-600 text-sm mt-1">NSHM KNOWLEDGE CAMPUS</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="DR. DHRUBASISH SARKAR" data-speaker-org="NSHM KNOWLEDGE CAMPUS">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">DR. SOURABH BHATTACHARYA</h3>
+                                <p class="text-blue-600 font-medium">ASSOCIATE PROFESSOR</p>
+                                <p class="text-slate-600 text-sm mt-1">HALDIA INSTITUTE OF TECHNOLOGY, HALDIA</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="DR. SOURABH BHATTACHARYA" data-speaker-org="HALDIA INSTITUTE OF TECHNOLOGY, HALDIA">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">DR. SHIVAJI BANERJEE</h3>
+                                <p class="text-blue-600 font-medium">SENIOR ASSISTANT PROFESSOR</p>
+                                <p class="text-slate-600 text-sm mt-1">ST. XAVIER’S COLLEGE, KOLKATA</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="DR. SHIVAJI BANERJEE" data-speaker-org="ST. XAVIER’S COLLEGE, KOLKATA">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">DR. MOUTAN ROY</h3>
+                                <p class="text-blue-600 font-medium">ASSISTANT PROFESSOR</p>
+                                <p class="text-slate-600 text-sm mt-1">WEST BENGAL EDUCATION SERVICE</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="DR. MOUTAN ROY" data-speaker-org="WEST BENGAL EDUCATION SERVICE">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">SUBHENDU PODDAR</h3>
+                                <p class="text-blue-600 font-medium">VP (HR)</p>
+                                <p class="text-slate-600 text-sm mt-1">KOTHARI MEDICAL HOSPITAL</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="SUBHENDU PODDAR" data-speaker-org="KOTHARI MEDICAL HOSPITAL">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">MOUMITA ROY CHOWDHURY</h3>
+                                <p class="text-blue-600 font-medium">GROUP ADMINISTRATIVE OPERATIONS HEAD</p>
+                                <p class="text-slate-600 text-sm mt-1">AMBUJA NEOTIA HEALTHCARE VENTURE LTD</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="MOUMITA ROY CHOWDHURY" data-speaker-org="AMBUJA NEOTIA HEALTHCARE VENTURE LTD">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">MR. B.G MENON</h3>
+                                <p class="text-blue-600 font-medium">MANAGING DIRECTOR</p>
+                                <p class="text-slate-600 text-sm mt-1">ACME CONSULTING AND ACME HOSPITAL PROJECTS</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="MR. B.G MENON" data-speaker-org="ACME CONSULTING">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">DR. KAJAL KRISHNA BANIK</h3>
+                                <p class="text-blue-600 font-medium">MEDICAL SUPERINTENDENT</p>
+                                <p class="text-slate-600 text-sm mt-1">WBHS</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="DR. KAJAL KRISHNA BANIK" data-speaker-org="WBHS">
+                                ✨ Learn More
+                            </button>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">DR. RIVU BASU</h3>
+                                <p class="text-blue-600 font-medium">ASSISTANT PROFESSOR</p>
+                                <p class="text-slate-600 text-sm mt-1">AIIHPH</p>
+                            </div>
+                            <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="DR. RIVU BASU" data-speaker-org="AIIHPH">
+                                ✨ Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="committees" class="py-20">
+                <div class="container mx-auto max-w-7xl px-6">
+                    <div class="text-center mb-12">
+                        <h2 class="text-4xl font-extrabold text-slate-900">Conference Committees</h2>
+                        <div class="w-24 h-1.5 bg-teal-600 mx-auto mt-4 rounded-xl"></div>
+                        <p class="text-lg text-slate-600 mt-4 max-w-2xl mx-auto">
+                            Guiding the conference vision with their expertise and leadership.
+                        </p>
+                    </div>
+                    
+                    <div id="committees-organizing" class="mb-16">
+                        <h3 class="text-3xl font-bold text-slate-800 mb-8 text-center">Organizing Committee</h3>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                            <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                                <div>
+                                    <h4 class="text-xl font-bold text-slate-900">Mr. Phalguni Mookhopadhyay</h4>
+                                    <p class="text-blue-600 font-medium">Chief Patron</p>
+                                    <p class="text-slate-600 text-sm mt-1">Chancellor, Brainware University</p>
+                                </div>
+                                <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Mr. Phalguni Mookhopadhyay" data-speaker-org="Brainware University">
+                                    ✨ Learn More
+                                </button>
+                            </div>
+                            <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                                <div>
+                                    <h4 class="text-xl font-bold text-slate-900">Prof. Sankar Gangopadhyay</h4>
+                                    <p class="text-blue-600 font-medium">Patron</p>
+                                    <p class="text-slate-600 text-sm mt-1">Brainware University</p>
+                                </div>
+                                <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Prof. Sankar Gangopadhyay" data-speaker-org="Brainware University">
+                                    ✨ Learn More
+                                </button>
+                            </div>
+                            <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                                <div>
+                                    <h4 class="text-xl font-bold text-slate-900">Ms. Mahua Pal</h4>
+                                    <p class="text-blue-600 font-medium">Patron</p>
+                                    <p class="text-slate-600 text-sm mt-1">Registrar, Brainware University</p>
+                                </div>
+                                <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Mahua Pal" data-speaker-org="Brainware University">
+                                    ✨ Learn More
+                                </button>
+                            </div>
+                            <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                                <div>
+                                    <h4 class="text-xl font-bold text-slate-900">Dr. Anant Kumar Srivastava</h4>
+                                    <p class="text-blue-600 font-medium">Chairperson</p>
+                                    <p class="text-slate-600 text-sm mt-1">Professor and Dean, School of Management & Commerce</p>
+                                </div>
+                                <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Dr. Anant Kumar Srivastava" data-speaker-org="Brainware University">
+                                    ✨ Learn More
+                                </button>
+                            </div>
+                            <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                                <div>
+                                    <h4 class="text-xl font-bold text-slate-900">Dr. Deepshikha Datta</h4>
+                                    <p class="text-blue-600 font-medium">Co-Chairperson</p>
+                                    <p class="text-slate-600 text-sm mt-1">Director Research, Brainware University</p>
+                                </div>
+                                <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Dr. Deepshikha Datta" data-speaker-org="Brainware University">
+                                    ✨ Learn More
+                                </button>
+                            </div>
+                            <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                                <div>
+                                    <h4 class="text-xl font-bold text-slate-900">Dr. Sourav Gangopadhyay</h4>
+                                    <p class="text-blue-600 font-medium">Organizing Secretary</p>
+                                    <p class="text-slate-600 text-sm mt-1">Associate Professor& HOD, Department of Hospital Management</p>
+                                </div>
+                                <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Dr. Sourav Gangopadhyay" data-speaker-org="Brainware University">
+                                    ✨ Learn More
+                                </button>
+                            </div>
+                            <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                                <div>
+                                    <h4 class="text-xl font-bold text-slate-900">Dr. Jayeeta Majumder</h4>
+                                    <p class="text-blue-600 font-medium">Convenor</p>
+                                    <p class="text-slate-600 text-sm mt-1">Associate Professor, Dept. of Hospital Management</p>
+                                </div>
+                                <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Dr. Jayeeta Majumder" data-speaker-org="Brainware University">
+                                    ✨ Learn More
+                                </button>
+                            </div>
+                            <div class="glass-card glass-card-hover p-6 text-center flex flex-col justify-between">
+                                <div>
+                                    <h4 class="text-xl font-bold text-slate-900">Dr. Sutapa Chatterjee</h4>
+                                    <p class="text-blue-600 font-medium">Convenor</p>
+                                    <p class="text-slate-600 text-sm mt-1">Associate Professor, Dept. of Cyber Science and Technology</p>
+                                </div>
+                                <button class="open-bio-modal mt-4 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Dr. Sutapa Chatterjee" data-speaker-org="Brainware University">
+                                    ✨ Learn More
+                                </button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="text-2xl font-bold text-slate-800 mb-8 text-center">Co-Convenors</h4>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                                
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Anisha Biswas</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Anisha Biswas" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Arunika Bhadra</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Arunika Bhadra" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Payel Bakshi</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Payel Bakshi" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Mr. Suvayan Biswas</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Mr. Suvayan Biswas" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Senjuti Banerjee</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Senjuti Banerjee" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Aaliya Nashat</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Aaliya Nashat" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Saptaparni Roy Chowdhury</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Saptaparni Roy Chowdhury" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Sreejita Bose</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Sreejita Bose" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Mr. Ayan Banerjee</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Mr. Ayan Banerjee" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Lucky Adhikari</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Lucky Adhikari" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Mr. Rakesh Sharma</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Mr. Rakesh Sharma" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Utsa Pramanik</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Utsa Pramanik" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Dr. Dipanwita Chattopadhyay</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Dr. Dipanwita Chattopadhyay" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Swagata Rana Giri</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Swagata Rana Giri" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Sonali Das</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Sonali Das" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Ms. Swarnali Mukherjee</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Ms. Swarnali Mukherjee" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+                                <div class="glass-card glass-card-hover p-4 text-center flex flex-col justify-between">
+                                    <div>
+                                        <h5 class="text-md font-semibold text-slate-900">Mr. Swarnendu Dutta</h5>
+                                        <p class="text-slate-600 text-sm">Assistant Professor</p>
+                                    </div>
+                                    <button class="open-bio-modal mt-3 text-sm text-teal-600 font-semibold hover:text-teal-800" data-speaker-name="Mr. Swarnendu Dutta" data-speaker-org="Brainware University">
+                                        ✨ Learn More
+                                    </button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="committees-advisory" class="mb-16">
+                        <h3 class="text-3xl font-bold text-slate-800 mb-8 text-center">Advisory Committee</h3>
+                        
+                        <div class="mb-10">
+                            <h4 class="text-2xl font-semibold text-slate-900 mb-6">International</h4>
+                            <div class="glass-card p-6 overflow-x-auto">
+                                <table class="min-w-full">
+                                    <thead class="border-b border-slate-300/50">
+                                        <tr>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-slate-600 uppercase tracking-wider">Name</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-slate-600 uppercase tracking-wider">Designation</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-slate-600 uppercase tracking-wider">Organization</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-300/50">
+                                        <tr>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Dr. Nazrul Islam</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">Professor</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">Independent University Bangladesh</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Dr. Afreen Banu</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">CQI Coordinator, Faculty of Medicine & Health Sciences</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">Lincoln University College, Malaysia</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Dr. Mamun Habib</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">Adjunct Professor</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">University Tun Abdul Razak, Malaysia</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-10">
+                            <h4 class="text-2xl font-semibold text-slate-900 mb-6">National</h4>
+                            <div class="glass-card p-6 overflow-x-auto">
+                                <table class="min-w-full">
+                                    <thead class="border-b border-slate-300/50">
+                                        <tr>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-slate-600 uppercase tracking-wider">Name</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-slate-600 uppercase tracking-wider">Designation</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-slate-600 uppercase tracking-wider">Organization</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-300/50">
+                                        <tr>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Dr. S.J Manjunath</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">Professor</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">BIMS- University Of Mysore</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Dr. Ashutosh Kar</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">Associate Professor</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">NSHM Knowledge Campus, Kolkata</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Dr. Sangram Ray</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">Associate Professor</td>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-700">NIT, SIKKIM</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+            </section>
+        </div>
+
+        <div id="tracks-page" class="page-content hidden">
+            <section id="tracks" class="py-20">
+                <div class="container mx-auto max-w-7xl px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-4xl font-extrabold text-slate-900">Conference Tracks</h2>
+                        <div class="w-24 h-1.5 bg-teal-600 mx-auto mt-4 rounded-xl"></div>
+                        <p class="text-lg text-slate-600 mt-4 max-w-3xl mx-auto">
+                            Explore the diverse topics and themes that will be covered during the conference, from AI in healthcare to global challenges.
+                        </p>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        
+                        <div class="glass-card glass-card-hover p-8">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">Track 1: AI-Enabled Smart Community Healthcare</h3>
+                            <p class="text-slate-700 font-medium mb-4">
+                                <span class="font-semibold text-slate-800">Track Chair:</span> TBD
+                            </p>
+                            <ul class="space-y-2 text-slate-700 list-disc list-inside">
+                                <li>AI for strengthening primary and preventive healthcare</li>
+                                <li>Smart community health models and mHealth applications</li>
+                                <li>Digital inclusion and bridging healthcare access gaps</li>
+                                <li>Data-driven public health surveillance</li>
+                                <li>Community engagement through AI-driven communication</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="glass-card glass-card-hover p-8">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">Track 2: AI and Innovation for Sustainable Healthcare Systems</h3>
+                            <p class="text-slate-700 font-medium mb-4">
+                                <span class="font-semibold text-slate-800">Track Chair:</span> TBD
+                            </p>
+                            <ul class="space-y-2 text-slate-700 list-disc list-inside">
+                                <li>AI applications in disease prediction and diagnosis</li>
+                                <li>Smart and sustainable hospital infrastructure</li>
+                                <li>Predictive analytics for data-driven planning</li>
+                                <li>Optimization of healthcare resources</li>
+                                <li>Digital health platforms, telemedicine, and mHealth</li>
+                            </ul>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-8">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">Track 3: Health Informatics and Security Solutions</h3>
+                            <p class="text-slate-700 font-medium mb-4">
+                                <span class="font-semibold text-slate-800">Track Chair:</span> Dr. Sutapa Chatterjee
+                            </p>
+                            <ul class="space-y-2 text-slate-700 list-disc list-inside">
+                                <li>Health information systems and interoperability</li>
+                                <li>Cyber security and data privacy in digital health</li>
+                                <li>Block chain applications in healthcare data</li>
+                                <li>AI in health data analytics and decision support</li>
+                                <li>Governance frameworks for ethical health informatics</li>
+                            </ul>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-8">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">Track 4: Management, Strategy & Leadership for Sustainability</h3>
+                            <p class="text-slate-700 font-medium mb-4">
+                                <span class="font-semibold text-slate-800">Track Chair:</span> Dr. Anant Kumar Srivastava
+                            </p>
+                            <ul class="space-y-2 text-slate-700 list-disc list-inside">
+                                <li>Sustainable business models and healthcare strategy</li>
+                                <li>Leadership for ESG transformation</li>
+                                <li>Strategic HRM, AI, and the Future of Work</li>
+                                <li>Risk, crisis, and resilience management</li>
+                                <li>Entrepreneurship and innovation-driven growth</li>
+                            </ul>
+                        </div>
+
+                        <div class="glass-card glass-card-hover p-8">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">Track 5: Global Challenges: Post-Pandemic Healthcare</h3>
+                            <p class="text-slate-700 font-medium mb-4">
+                                <span class="font-semibold text-slate-800">Track Chair:</span> TBD
+                            </p>
+                            <ul class="space-y-2 text-slate-700 list-disc list-inside">
+                                <li>Building resilient health systems post-pandemic</li>
+                                <li>Global health diplomacy and collaborations</li>
+                                <li>Policy frameworks for sustainable preparedness</li>
+                                <li>Addressing mental health, equity, and social determinants</li>
+                                <li>Climate change, health risks, and adaptation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="papers-page" class="page-content hidden">
+            <section id="papers" class="py-20">
+                <div class="container mx-auto max-w-7xl px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-4xl font-extrabold text-slate-900">Call for Papers</h2>
+                        <div class="w-24 h-1.5 bg-teal-600 mx-auto mt-4 rounded-xl"></div>
+                        <p class="text-lg text-slate-600 mt-4 max-w-3xl mx-auto">
+                            Submit your original research and be part of the conversation shaping the future of healthcare.
+                        </p>
+                    </div>
+
+                    <div class="text-center mb-16">
+                        <button id="open-ai-modal" class="bg-gradient-to-r from-blue-600 to-teal-500 text-white px-10 py-4 rounded-xl shadow-lg font-semibold text-lg hover:from-blue-700 hover:to-teal-600 transition duration-300 transform hover:scale-105">
+                            ✨ Use AI Paper Assistant
+                        </button>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                        
+                        <div class="lg:col-span-2 space-y-12">
+                            
+                            <div id="papers-publication" class="glass-card glass-card-hover p-8">
+                                <h3 class="text-3xl font-bold text-slate-900 mb-4">Publication Opportunities</h3>
+                                <div class="w-20 h-1 bg-teal-600 mb-4 rounded-xl"></div>
+                                <div class="space-y-4 text-lg text-slate-700 leading-relaxed">
+                                    <p>
+                                        Selected high-quality papers, following a rigorous peer-review process by the Editorial Board, will be considered for publication in reputed <strong class="font-semibold text-slate-800">Web of Science (WoS) indexed journals</strong>, subject to the respective norms and guidelines of the journals. An Article Processing Charge (APC), if applicable, will be levied only on accepted manuscripts, at the discretion of the publishing house.
+                                    </p>
+                                    <p>
+                                        Submission to the conference does not guarantee journal publication. Authors are encouraged to submit original research papers, review articles, or case studies that have not been published elsewhere.
+                                    </p>
+                                    <p>
+                                        All other accepted full papers will be considered for inclusion in an <strong class="font-semibold text-slate-800">ISBN Book</strong>.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div id="papers-style" class="glass-card glass-card-hover p-8">
+                                <h3 class="text-3xl font-bold text-slate-900 mb-4">Style Sheet for Research Article</h3>
+                                <div class="w-20 h-1 bg-teal-600 mb-4 rounded-xl"></div>
+                                <ul class="space-y-3 text-lg text-slate-700 list-decimal list-outside ml-6 leading-relaxed">
+                                    <li>The manuscript should be typed on one side of the paper, MS Word Font style (12pt.) with single-spacing, extra space between sections, and 1-inch (2.54 cm) margins.</li>
+                                    <li>The main body of the text should be presented in a double-column format.</li>
+                                    <li>An abstract must be provided before the Introduction (around 150 words).</li>
+                                    <li>One author must be designated as the corresponding author, with full contact details.</li>
+                                    <li>The number of keywords should be up to 5.</li>
+                                    <li>Contributor’s affiliations, postal and email address must be provided at the end of the first page as a footnote.</li>
+                                    <li>Endnotes should follow numerical order; footnotes should be avoided (except affiliations).</li>
+                                    <li>Use only black and white for charts, graphs, and tables.</li>
+                                    <li>Paper length: Articles (Review Articles) should not ordinarily exceed 2500 words.</li>
+                                    <li>Manuscripts will be considered only if the Plagiarism and AI Similarity Report indicates a similarity index of less than 10%.</li>
+                                    <li>Text: Follow this order: Title, Authors, Abstract, Main text, Acknowledgements, Appendix, References, Figure Captions, Tables.</li>
+                                    <li>References: Must conform to the American Physical Society (APS) citation style.</li>
+                                    <li>Illustrations: Must be camera-ready. Photographs, charts, and diagrams are all "Figure(s)".</li>
+                                    <li>Color figures will incur an extra charge. All figures must accompany a caption.</li>
+                                    <li>Tables: Numbered consecutively with a suitable caption. No vertical rules.</li>
+                                </ul>
+                                <p class="text-lg text-slate-700 mt-4 leading-relaxed">
+                                    *Please note that all submissions must be accompanied by a similarity report generated from Turnitin or iThenticate.
+                                </p>
+                            </div>
+
+                            <div id="papers-contact" class="glass-card glass-card-hover p-8">
+                                <h3 class="text-3xl font-bold text-slate-900 mb-4">In case of any queries, please contact:</h3>
+                                <div class="w-20 h-1 bg-teal-600 mb-4 rounded-xl"></div>
+                                <div class="space-y-2 text-lg text-slate-700 leading-relaxed">
+                                    <p>Ms. Payel Bakshi: <strong class="font-semibold text-slate-800">(+91) 861 729 8207</strong></p>
+                                    <p>Ms. Saptaparni Roy Chowdhury: <strong class="font-semibold text-slate-800">(+91) 6290 446 273</strong></p>
+                                    <p>Ms. Sreejita Bose: <strong class="font-semibold text-slate-800">(+91) 83350 93183</strong></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <aside class="lg:col-span-1 space-y-8">
+                            
+                            <div class="sidebar-widget glass-card glass-card-hover p-8">
+                                <h4 class="text-2xl font-bold text-slate-900 mb-6">Important Dates</h4>
+                                <ul class="space-y-4">
+                                    <li class="flex justify-between items-center">
+                                        <span class="text-slate-700">Full Paper Submission</span>
+                                        <span class="font-bold text-teal-700 text-right">Dec 31, 2025</span>
+                                    </li>
+                                    <li class="flex justify-between items-center border-t border-slate-300/50 pt-4">
+                                        <span class="text-slate-700">Acceptance Status Update</span>
+                                        <span class="font-bold text-teal-700 text-right">Jan 10, 2026</span>
+                                    </li>
+                                    <li class="flex justify-between items-center border-t border-slate-300/50 pt-4">
+                                        <span class="text-slate-700">Early Bird Registration</span>
+                                        <span class="font-bold text-teal-700 text-right">Jan 20, 2026</span>
+                                    </li>
+                                    <li class="flex justify-between items-center border-t border-slate-300/50 pt-4">
+                                        <span class="text-slate-700">Final Registration</span>
+                                        <span class="font-bold text-teal-700 text-right">Feb 20, 2026</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="sidebar-widget glass-card glass-card-hover p-8">
+                                <h4 class="text-2xl font-bold text-slate-900 mb-6">Registration Fees</h4>
+                                <div class="overflow-x-auto">
+                                    <table class="min-w-full">
+                                        <thead class="border-b border-slate-300/50">
+                                            <tr>
+                                                <th class="px-4 py-3 text-left text-xs font-medium text-slate-600 uppercase">Participant</th>
+                                                <th class="px-4 py-3 text-left text-xs font-medium text-slate-600 uppercase">Online</th>
+                                                <th class="px-4 py-3 text-left text-xs font-medium text-slate-600 uppercase">Offline</th>
+                                                <th class="px-4 py-3 text-left text-xs font-medium text-slate-600 uppercase">Early Bird</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="divide-y divide-slate-300/50">
+                                            <tr>
+                                                <td class="px-4 py-3 text-sm font-medium text-slate-900">Industry</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹1800</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹2500</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹2200</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="px-4 py-3 text-sm font-medium text-slate-900">Academic</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹1000</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹1500</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹1200</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="px-4 py-3 text-sm font-medium text-slate-900">Research Scholars</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹800</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹1200</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹1000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="px-4 py-3 text-sm font-medium text-slate-900">PG/UG Students</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹500</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹1000</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">₹600</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="px-4 py-3 text-sm font-medium text-slate-900">Foreign (Online)</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">$50</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">-</td>
+                                                <td class="px-4 py-3 text-sm text-slate-700">-</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="register-page" class="page-content hidden">
+            <section id="register" class="py-20 min-h-screen">
+                <div class="container mx-auto max-w-7xl px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-4xl font-extrabold text-slate-900">Register for HEALCON 2026</h2>
+                        <div class="w-24 h-1.5 bg-teal-600 mx-auto mt-4 rounded-xl"></div>
+                        <p class="text-lg text-slate-600 mt-4 max-w-3xl mx-auto">
+                            We look forward to welcoming you. Please complete the form below to secure your spot.
+                        </p>
+                    </div>
+                    
+                    <div class="glass-card max-w-4xl mx-auto p-8">
+                        <div class="aspect-w-16 aspect-h-9">
+                            <p class="text-center text-slate-500 py-32">
+                                Your Google Form `&lt;iframe&gt;` will be embedded here.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+    
+    <footer class="bg-slate-800/80 backdrop-blur-lg text-slate-300 py-16 mt-20 border-t border-slate-700/50">
+        <div class="container mx-auto max-w-7xl px-6 text-center">
+            <p class="text-2xl font-bold text-white mb-2">HEALCON 2026</p>
+            <p class="mb-6">Brainware University, Barasat, Kolkata, West Bengal, India.</p>
+            <p class="text-slate-400 text-sm">&copy; 2025 HEALCON 2026. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTopButton" class="fixed bottom-8 right-8 bg-teal-600/80 backdrop-blur-lg text-white p-3 rounded-full shadow-lg hover:bg-teal-700 transition-all duration-300 opacity-0" style="visibility: hidden;">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+    
+    <div id="ai-modal-backdrop" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div id="ai-modal" class="glass-card w-full max-w-2xl p-8 rounded-xl shadow-2xl relative">
+            <button id="close-ai-modal" class="absolute top-4 right-4 text-slate-500 hover:text-slate-800 transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+
+            <h3 class="text-2xl font-bold text-slate-900 mb-2">✨ AI Paper Assistant</h3>
+            <p class="text-slate-600 mb-6">Get help refining your paper idea for HEALCON 2026.</p>
+
+            <div class="space-y-4">
+                <div>
+                    <label for="paper-idea" class="block text-sm font-medium text-slate-700 mb-1">Your Paper Idea or Abstract:</label>
+                    <textarea id="paper-idea" rows="8" class="w-full p-3 border border-slate-300/50 rounded-xl shadow-inner focus:outline-none focus:ring-2 focus:ring-teal-500 bg-white/80" placeholder="Paste your rough abstract or describe your paper's core idea..."></textarea>
+                </div>
+                <div>
+                    <label for="paper-track" class="block text-sm font-medium text-slate-700 mb-1">Target Conference Track:</label>
+                    <select id="paper-track" class="w-full p-3 border border-slate-300/50 rounded-xl shadow-inner focus:outline-none focus:ring-2 focus:ring-teal-500 bg-white/80 appearance-none">
+                        <option value="Track 1: AI-Enabled Smart Community Healthcare">Track 1: AI-Enabled Smart Community Healthcare</option>
+                        <option value="Track 2: AI and Innovation for Sustainable Healthcare Systems">Track 2: AI and Innovation for Sustainable Healthcare Systems</option>
+                        <option value="Track 3: Health Informatics and Security Solutions">Track 3: Health Informatics and Security Solutions</option>
+                        <option value="Track 4: Management, Strategy & Leadership for Sustainability">Track 4: Management, Strategy & Leadership for Sustainability</option>
+                        <option value="Track 5: Global Challenges: Post-Pandemic Healthcare">Track 5: Global Challenges: Post-Pandemic Healthcare</option>
+                    </select>
+                </div>
+                <button id="generate-ai-feedback" class="w-full bg-gradient-to-r from-blue-600 to-teal-500 text-white px-8 py-3 rounded-xl shadow-lg font-semibold text-lg hover:from-blue-700 hover:to-teal-600 transition duration-300 flex items-center justify-center">
+                    <span id="generate-ai-text">Generate Feedback</span>
+                    <svg id="ai-loading-spinner" class="animate-spin -ml-1 mr-3 h-5 w-5 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="ai-output" class="mt-8 hidden space-y-6">
+                <p id="ai-error" class="text-red-600"></p>
+                <div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">Revised Abstract:</h4>
+                    <div id="ai-abstract" class="glass-card p-4 border-slate-300/50 bg-blue-50/30 text-slate-700 leading-relaxed whitespace-pre-wrap"></div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">Title Suggestions:</h4>
+                    <ul id="ai-titles" class="list-disc list-inside text-slate-700 space-y-1"></ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">Track Fit Analysis:</h4>
+                    <p id="ai-fit" class="text-slate-700 leading-relaxed"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="ai-bio-modal-backdrop" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div id="ai-bio-modal" class="glass-card w-full max-w-2xl p-8 rounded-xl shadow-2xl relative">
+            <button id="close-ai-bio-modal" class="absolute top-4 right-4 text-slate-500 hover:text-slate-800 transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+
+            <h3 id="ai-bio-speaker-name" class="text-2xl font-bold text-slate-900 mb-6">Loading Speaker Info...</h3>
+
+            <div id="ai-bio-output" class="mt-8 space-y-6 min-h-[10rem]">
+                <div id="ai-bio-loading" class="ai-spinner"></div>
+                <p id="ai-bio-content" class="text-slate-700 leading-relaxed"></p>
+                <p id="ai-bio-error" class="text-red-600"></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
